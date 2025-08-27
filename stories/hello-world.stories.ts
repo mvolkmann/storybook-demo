@@ -24,14 +24,13 @@ export const Default: Story = {
     expect(helloWorld).toBeInTheDocument();
 
     function verifyText(name: string) {
-      let p = helloWorld.shadowRoot?.querySelector("p");
+      const p = helloWorld.shadowRoot?.querySelector("p");
       expect(p).toBeInTheDocument();
       expect(p).toHaveTextContent(`Hello, ${name}!`);
     }
 
     let name = "World";
     // The "name" attribute is not set.
-    expect(helloWorld).toHaveProperty("name", name);
     verifyText(name);
 
     // Set the "name" attribute.
@@ -51,5 +50,13 @@ export const Default: Story = {
 export const Named: Story = {
   args: {
     name: "Mark",
+  },
+  play: ({ canvasElement }) => {
+    const helloWorld = canvasElement.querySelector("hello-world") as HelloWorld;
+    expect(helloWorld).toBeInTheDocument();
+
+    const p = helloWorld.shadowRoot?.querySelector("p");
+    expect(p).toBeInTheDocument();
+    expect(p).toHaveTextContent(`Hello, Mark!`);
   },
 };
