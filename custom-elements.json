@@ -1,0 +1,578 @@
+{
+  "schemaVersion": "1.0.0",
+  "readme": "",
+  "modules": [
+    {
+      "kind": "javascript-module",
+      "path": "hello-world.js",
+      "declarations": [
+        {
+          "kind": "class",
+          "description": "A \"Hello World\" component.",
+          "name": "HelloWorld",
+          "members": [
+            {
+              "kind": "field",
+              "name": "name"
+            },
+            {
+              "kind": "method",
+              "name": "#render",
+              "privacy": "private"
+            }
+          ],
+          "attributes": [
+            {
+              "name": "name"
+            }
+          ],
+          "superclass": {
+            "name": "HTMLElement"
+          },
+          "tagName": "hello-world",
+          "customElement": true
+        }
+      ],
+      "exports": [
+        {
+          "kind": "custom-element-definition",
+          "name": "hello-world",
+          "declaration": {
+            "name": "HelloWorld",
+            "module": "hello-world.js"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "javascript-module",
+      "path": "variety-pack.ts",
+      "declarations": [
+        {
+          "kind": "class",
+          "description": "This is used to demonstrate Storybook type inference.",
+          "name": "VarietyPack",
+          "members": [
+            {
+              "kind": "field",
+              "name": "approved",
+              "type": {
+                "text": "boolean"
+              },
+              "default": "false"
+            },
+            {
+              "kind": "field",
+              "name": "color",
+              "type": {
+                "text": "Color"
+              }
+            },
+            {
+              "kind": "field",
+              "name": "colors",
+              "type": {
+                "text": "Color[]"
+              },
+              "default": "[]"
+            },
+            {
+              "kind": "field",
+              "name": "date",
+              "default": "new Date()"
+            },
+            {
+              "kind": "field",
+              "name": "file",
+              "type": {
+                "text": "File | null"
+              },
+              "default": "null"
+            },
+            {
+              "kind": "field",
+              "name": "number",
+              "type": {
+                "text": "number"
+              },
+              "default": "0"
+            },
+            {
+              "kind": "field",
+              "name": "text",
+              "type": {
+                "text": "string"
+              },
+              "default": "\"\""
+            },
+            {
+              "kind": "method",
+              "name": "render"
+            }
+          ],
+          "attributes": [
+            {
+              "name": "approved",
+              "type": {
+                "text": "boolean"
+              },
+              "description": "Is it approved?",
+              "default": "false"
+            },
+            {
+              "name": "color",
+              "type": {
+                "text": "Color"
+              },
+              "description": "a color",
+              "default": "Color.Red"
+            },
+            {
+              "name": "colors",
+              "type": {
+                "text": "Color[]"
+              },
+              "description": "a list of colors",
+              "default": "[]"
+            },
+            {
+              "name": "date",
+              "type": {
+                "text": "Date"
+              },
+              "description": "a date",
+              "default": "new Date()"
+            },
+            {
+              "name": "file",
+              "type": {
+                "text": "File|null"
+              },
+              "description": "a file",
+              "default": "null"
+            },
+            {
+              "name": "number",
+              "type": {
+                "text": "number"
+              },
+              "description": "a number",
+              "default": "0"
+            },
+            {
+              "name": "text",
+              "type": {
+                "text": "text"
+              },
+              "description": "a string",
+              "default": "\"\""
+            }
+          ],
+          "superclass": {
+            "name": "HTMLElement"
+          },
+          "tagName": "variety-pack",
+          "customElement": true
+        }
+      ],
+      "exports": [
+        {
+          "kind": "custom-element-definition",
+          "name": "variety-pack",
+          "declaration": {
+            "name": "VarietyPack",
+            "module": "variety-pack.ts"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "javascript-module",
+      "path": "stories/Button.stories.ts",
+      "declarations": [
+        {
+          "kind": "variable",
+          "name": "meta",
+          "default": "{ title: 'Example/Button', tags: ['autodocs'], render: (args) => Button(args), argTypes: { backgroundColor: { control: 'color' }, size: { control: { type: 'select' }, options: ['small', 'medium', 'large'], }, }, args: { onClick: fn() }, } satisfies Meta<ButtonProps>"
+        },
+        {
+          "kind": "variable",
+          "name": "Primary",
+          "type": {
+            "text": "Story"
+          },
+          "default": "{ args: { primary: true, label: 'Button', }, }"
+        },
+        {
+          "kind": "variable",
+          "name": "Secondary",
+          "type": {
+            "text": "Story"
+          },
+          "default": "{ args: { label: 'Button', }, }"
+        },
+        {
+          "kind": "variable",
+          "name": "Large",
+          "type": {
+            "text": "Story"
+          },
+          "default": "{ args: { size: 'large', label: 'Button', }, }"
+        },
+        {
+          "kind": "variable",
+          "name": "Small",
+          "type": {
+            "text": "Story"
+          },
+          "default": "{ args: { size: 'small', label: 'Button', }, }"
+        }
+      ],
+      "exports": [
+        {
+          "kind": "js",
+          "name": "default",
+          "declaration": {
+            "name": "meta",
+            "module": "stories/Button.stories.ts"
+          }
+        },
+        {
+          "kind": "js",
+          "name": "Primary",
+          "declaration": {
+            "name": "Primary",
+            "module": "stories/Button.stories.ts"
+          }
+        },
+        {
+          "kind": "js",
+          "name": "Secondary",
+          "declaration": {
+            "name": "Secondary",
+            "module": "stories/Button.stories.ts"
+          }
+        },
+        {
+          "kind": "js",
+          "name": "Large",
+          "declaration": {
+            "name": "Large",
+            "module": "stories/Button.stories.ts"
+          }
+        },
+        {
+          "kind": "js",
+          "name": "Small",
+          "declaration": {
+            "name": "Small",
+            "module": "stories/Button.stories.ts"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "javascript-module",
+      "path": "stories/Button.ts",
+      "declarations": [
+        {
+          "kind": "function",
+          "name": "Button",
+          "parameters": [
+            {
+              "name": "{ primary, backgroundColor, size, label, onClick }",
+              "type": {
+                "text": "ButtonProps"
+              }
+            }
+          ],
+          "description": "Primary UI component for user interaction"
+        }
+      ],
+      "exports": [
+        {
+          "kind": "js",
+          "name": "Button",
+          "declaration": {
+            "name": "Button",
+            "module": "stories/Button.ts"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "javascript-module",
+      "path": "stories/Header.stories.ts",
+      "declarations": [
+        {
+          "kind": "variable",
+          "name": "meta",
+          "default": "{ title: 'Example/Header', // This component will have an automatically generated Autodocs entry: https://storybook.js.org/docs/writing-docs/autodocs tags: ['autodocs'], render: (args: HeaderProps) => Header(args), args: { onLogin: fn(), onLogout: fn(), onCreateAccount: fn(), }, } satisfies Meta<HeaderProps>"
+        },
+        {
+          "kind": "variable",
+          "name": "LoggedIn",
+          "type": {
+            "text": "Story"
+          },
+          "default": "{ args: { user: { name: 'Jane Doe', }, }, }"
+        },
+        {
+          "kind": "variable",
+          "name": "LoggedOut",
+          "type": {
+            "text": "Story"
+          },
+          "default": "{}"
+        }
+      ],
+      "exports": [
+        {
+          "kind": "js",
+          "name": "default",
+          "declaration": {
+            "name": "meta",
+            "module": "stories/Header.stories.ts"
+          }
+        },
+        {
+          "kind": "js",
+          "name": "LoggedIn",
+          "declaration": {
+            "name": "LoggedIn",
+            "module": "stories/Header.stories.ts"
+          }
+        },
+        {
+          "kind": "js",
+          "name": "LoggedOut",
+          "declaration": {
+            "name": "LoggedOut",
+            "module": "stories/Header.stories.ts"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "javascript-module",
+      "path": "stories/Header.ts",
+      "declarations": [
+        {
+          "kind": "function",
+          "name": "Header",
+          "parameters": [
+            {
+              "name": "{ user, onLogin, onLogout, onCreateAccount }",
+              "type": {
+                "text": "HeaderProps"
+              }
+            }
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "kind": "js",
+          "name": "Header",
+          "declaration": {
+            "name": "Header",
+            "module": "stories/Header.ts"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "javascript-module",
+      "path": "stories/Page.stories.ts",
+      "declarations": [
+        {
+          "kind": "variable",
+          "name": "meta",
+          "default": "{ title: 'Example/Page', render: (args: PageProps) => Page(args), } satisfies Meta<PageProps>"
+        },
+        {
+          "kind": "variable",
+          "name": "LoggedIn",
+          "type": {
+            "text": "Story"
+          },
+          "default": "{ args: { // More on composing args: https://storybook.js.org/docs/writing-stories/args#args-composition ...HeaderStories.LoggedIn.args, }, }"
+        },
+        {
+          "kind": "variable",
+          "name": "LoggedOut",
+          "type": {
+            "text": "Story"
+          },
+          "default": "{ args: { ...HeaderStories.LoggedOut.args, }, }"
+        }
+      ],
+      "exports": [
+        {
+          "kind": "js",
+          "name": "default",
+          "declaration": {
+            "name": "meta",
+            "module": "stories/Page.stories.ts"
+          }
+        },
+        {
+          "kind": "js",
+          "name": "LoggedIn",
+          "declaration": {
+            "name": "LoggedIn",
+            "module": "stories/Page.stories.ts"
+          }
+        },
+        {
+          "kind": "js",
+          "name": "LoggedOut",
+          "declaration": {
+            "name": "LoggedOut",
+            "module": "stories/Page.stories.ts"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "javascript-module",
+      "path": "stories/Page.ts",
+      "declarations": [
+        {
+          "kind": "function",
+          "name": "Page",
+          "parameters": [
+            {
+              "name": "{ user, onLogin, onLogout, onCreateAccount }",
+              "type": {
+                "text": "PageProps"
+              }
+            }
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "kind": "js",
+          "name": "Page",
+          "declaration": {
+            "name": "Page",
+            "module": "stories/Page.ts"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "javascript-module",
+      "path": "stories/hello-world.stories.ts",
+      "declarations": [
+        {
+          "kind": "variable",
+          "name": "meta",
+          "type": {
+            "text": "Meta<HelloWorld>"
+          },
+          "default": "{ title: \"Components/HelloWorld\", component: \"hello-world\", args, argTypes, render: (args) => template(args), parameters: { actions: { handles: events, }, }, //tags: [\"autodocs\"], }"
+        },
+        {
+          "kind": "variable",
+          "name": "Default",
+          "type": {
+            "text": "Story"
+          },
+          "default": "{ args: {}, }"
+        },
+        {
+          "kind": "variable",
+          "name": "Named",
+          "type": {
+            "text": "Story"
+          },
+          "default": "{ args: { name: \"Mark\", }, /* beforeEach: async (args) => { expect(args.name).toBe(\"Mark\"); }, //play: async ({ canvasElement }) => { play: async (args) => { console.log(\"hello-world.stories.ts play: args =\", args); expect(1 + 2).toBe(3); //const canvas = canvasElement as HTMLCanvasElement; const element = canvas.querySelector(\"hello-world\") as HelloWorld; expect(element).toBeDefined(); //expect(element).toBeInstanceOf(HelloWorld); expect(element.name).toBe(\"Mark\"); let name = \"Tami\"; element.setAttribute(\"name\", name); expect(element.name).toBe(name); expect(element.textContent).toBe(`Hello, ${name}!`); name = \"Comet\"; element.name = name; expect(element.getAttribute(\"name\")).toBe(name); expect(element.textContent).toBe(`Hello, ${name}!`); }, */ }"
+        }
+      ],
+      "exports": [
+        {
+          "kind": "js",
+          "name": "default",
+          "declaration": {
+            "name": "meta",
+            "module": "stories/hello-world.stories.ts"
+          }
+        },
+        {
+          "kind": "js",
+          "name": "Default",
+          "declaration": {
+            "name": "Default",
+            "module": "stories/hello-world.stories.ts"
+          }
+        },
+        {
+          "kind": "js",
+          "name": "Named",
+          "declaration": {
+            "name": "Named",
+            "module": "stories/hello-world.stories.ts"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "javascript-module",
+      "path": "stories/variety-pack.stories.ts",
+      "declarations": [
+        {
+          "kind": "variable",
+          "name": "meta",
+          "type": {
+            "text": "Meta"
+          },
+          "default": "{ title: \"Components/VarietyPack\", component: \"variety-pack\", argTypes: {}, tags: [\"autodocs\"], }"
+        },
+        {
+          "kind": "variable",
+          "name": "Default",
+          "type": {
+            "text": "Story"
+          },
+          "default": "{}"
+        },
+        {
+          "kind": "variable",
+          "name": "Specified",
+          "type": {
+            "text": "Story"
+          },
+          "default": "{ args: { approved: true, color: Color.Blue, colors: [Color.Red, Color.Green], date: new Date(1961, 3, 16), file: new File([\"line 1\", \"line 2\"], \"test.txt\"), number: 42, text: \"some text\", }, }"
+        }
+      ],
+      "exports": [
+        {
+          "kind": "js",
+          "name": "default",
+          "declaration": {
+            "name": "meta",
+            "module": "stories/variety-pack.stories.ts"
+          }
+        },
+        {
+          "kind": "js",
+          "name": "Default",
+          "declaration": {
+            "name": "Default",
+            "module": "stories/variety-pack.stories.ts"
+          }
+        },
+        {
+          "kind": "js",
+          "name": "Specified",
+          "declaration": {
+            "name": "Specified",
+            "module": "stories/variety-pack.stories.ts"
+          }
+        }
+      ]
+    }
+  ]
+}
